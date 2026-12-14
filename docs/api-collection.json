@@ -1,0 +1,3192 @@
+{
+  "info": {
+    "name": "API Version 1",
+    "description": "The first contract API for development",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "as-comparisons",
+      "item": [
+        {
+          "name": "Tabel perbandingan AS Number (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/as-comparisons",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "as-comparisons"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel perbandingan AS Number (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"search\": \"AS45294\",\n  \"status\": \"mismatch\",\n  \"ip_address\": \"103.\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/as-comparisons/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "as-comparisons",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan perbandingan AS Number",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/as-comparisons/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "as-comparisons",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "audit-logs",
+      "item": [
+        {
+          "name": "List audit log aktivitas pengguna (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/audit-logs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit-logs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel audit log (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"user\": \"Super Admin\",\n  \"action\": \"update\",\n  \"module\": \"manajemen_pengguna\",\n  \"search\": \"Export\",\n  \"end_date\": \"2026-10-29\",\n  \"start_date\": \"2026-10-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/audit-logs/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit-logs",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "Minta link reset password (lupa password)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"superadmin@komdigi.go.id\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/forgot-password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "forgot-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login dengan email dan password",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"superadmin@komdigi.go.id\",\n  \"password\": \"Password123\",\n  \"remember\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Data user yang sedang login",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Refresh token JWT",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/refresh",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "refresh"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Reset password dengan token dari email",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "noauth"
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"superadmin@komdigi.go.id\",\n  \"token\": \"3f9c1a7e5b2d4c6e8a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f\",\n  \"password\": \"PasswordBaru123\",\n  \"password_confirmation\": \"PasswordBaru123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/auth/reset-password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "reset-password"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "exports",
+      "item": [
+        {
+          "name": "Status export Excel",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/exports/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "exports",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Unduh file export Excel",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/exports/:id/download",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "exports",
+                ":id",
+                "download"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "isp-logs",
+      "item": [
+        {
+          "name": "List riwayat request API Integrasi Penapisan (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isp-logs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isp-logs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Detail request API Integrasi Penapisan beserta response",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isp-logs/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isp-logs",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel ISP log (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"search\": \"ISP Data\",\n  \"status\": \"failed\",\n  \"trigger\": \"manual\",\n  \"end_date\": \"2026-10-29\",\n  \"endpoint\": \"isp_data\",\n  \"start_date\": \"2026-10-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isp-logs/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isp-logs",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "isps",
+      "item": [
+        {
+          "name": "Daftar ISP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isps",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isps"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel Daftar ISP (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"city\": \"35.78\",\n  \"search\": \"Nusindo\",\n  \"province\": \"35\",\n  \"is_verified\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isps/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isps",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Peta sebaran ISP per wilayah",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isps/map",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isps",
+                "map"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Peta adopsi RPZ & RTBH per wilayah",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/isps/service-map",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "isps",
+                "service-map"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "new-ips",
+      "item": [
+        {
+          "name": "List IP baru per hari (default hari ini)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/new-ips",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "new-ips"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel IP baru per hari",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"date\": \"2026-11-19\",\n  \"type\": \"RPZ\",\n  \"sync_status\": \"not_synced\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/new-ips/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "new-ips",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan & grafik harian IP baru masuk",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/new-ips/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "new-ips",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Tren bulanan IP baru terdaftar vs sudah sinkron (per RPZ/RTBH)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/new-ips/trend",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "new-ips",
+                "trend"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Detail IP baru per bulan (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/new-ips/trend/ips",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "new-ips",
+                "trend",
+                "ips"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "options",
+      "item": [
+        {
+          "name": "Opsi aksi audit log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/audit-actions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "audit-actions"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi modul audit log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/audit-modules",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "audit-modules"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi kab/kota",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/cities",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "cities"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi nama endpoint ISP log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/isp-log-endpoints",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "isp-log-endpoints"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi status ISP log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/isp-log-statuses",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "isp-log-statuses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi pemicu ISP log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/isp-log-triggers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "isp-log-triggers"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi ISP",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/isps",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "isps"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi provinsi",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/provinces",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "provinces"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi role pengguna",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/roles",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "roles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi jenis error RPZ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/rpz-errors",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "rpz-errors"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi status serial RPZ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/rpz-serial-statuses",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "rpz-serial-statuses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi periode penarikan sync log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/sync-log-periods",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "sync-log-periods"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi tipe sync log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/sync-log-sources",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "sync-log-sources"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi status sync log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/sync-log-statuses",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "sync-log-statuses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Opsi pemicu sync log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/options/sync-log-triggers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "options",
+                "sync-log-triggers"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "rpz",
+      "item": [
+        {
+          "name": "Tabel detail RPZ per ISP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List ISP per kategori ISP Tidak Sinkronisasi RPZ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/alerts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "alerts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Data PDF Bukti Keterlambatan Sinkronisasi RPZ per ISP",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/alerts/:isp/proof",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "alerts",
+                ":isp",
+                "proof"
+              ],
+              "variable": [
+                {
+                  "key": "isp",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel ISP tidak sinkronisasi RPZ per kategori (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bucket\": \"90d\",\n  \"search\": \"Laxo\",\n  \"sort_by\": \"days_not_synced\",\n  \"category\": \"90d\",\n  \"sort_dir\": \"desc\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/alerts/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "alerts",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan ISP Tidak Sinkronisasi RPZ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/alerts/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "alerts",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Log percobaan transfer RPZ satu IP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/attempts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "attempts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Grafik sinkronisasi RPZ per periode",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/chart",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "chart"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel grafik sinkronisasi RPZ per periode (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"period\": \"monthly\",\n  \"end_date\": \"2026-11-30\",\n  \"start_date\": \"2025-12-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/chart/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "chart",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Menu Error RPZ per ISP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/errors",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "errors"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel menu Error RPZ per ISP (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"city\": \"32.75\",\n  \"error\": \"connection_reset\",\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"method\": \"IXFR\",\n  \"search\": \"Kings\",\n  \"end_date\": \"2026-11-07\",\n  \"province\": \"32\",\n  \"ip_address\": \"202.43.\",\n  \"start_date\": \"2026-11-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/errors/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "errors",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan menu Error RPZ (kartu & per jenis error)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/errors/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "errors",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel tabel detail RPZ (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"method\": \"AXFR\",\n  \"end_date\": \"2026-07-31\",\n  \"province\": \"31\",\n  \"ip_address\": \"202.43.\",\n  \"start_date\": \"2026-05-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List IP sync RPZ untuk popup Total IP Sync (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/ip",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "ip"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel list IP sync RPZ (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"method\": \"AXFR\",\n  \"search\": \"Kings\",\n  \"end_date\": \"2026-11-07\",\n  \"province\": \"31\",\n  \"ip_address\": \"202.43.\",\n  \"start_date\": \"2026-11-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/ip/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "ip",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Daftar IP per ISP dengan hitungan percobaan transfer (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/ips",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "ips"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List ISP sync RPZ untuk popup Total ISP Sync (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/isp",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "isp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel list ISP sync RPZ (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"method\": \"AXFR\",\n  \"end_date\": \"2026-07-31\",\n  \"province\": \"31\",\n  \"ip_address\": \"202.43.\",\n  \"start_date\": \"2026-05-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/isp/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "isp",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List master serial RPZ (serial unik + kemunculan pertama di log, pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/master-serials",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "master-serials"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan serial master untuk satu IP: hitungan percobaan per serial, serial yang tidak pernah dicoba = not_synced (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/serials",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "serials"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan RPZ (cardboard & donut)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List ISP per kategori Status Sinkronisasi RPZ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/sync-status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "sync-status"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan Status Sinkronisasi ISP RPZ",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/sync-status/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "sync-status",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel ISP Status Sinkronisasi RPZ per kategori (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bucket\": \"lt_30\",\n  \"sort_by\": \"days_not_synced\",\n  \"category\": \"lt_30\",\n  \"sort_dir\": \"asc\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/synced/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "synced",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List event transfer RPZ untuk popup Total AXFR/IXFR (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/transfers",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "transfers"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel event transfer RPZ (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"method\": \"AXFR\",\n  \"search\": \"Kings\",\n  \"end_date\": \"2026-11-07\",\n  \"province\": \"31\",\n  \"ip_address\": \"202.43.\",\n  \"start_date\": \"2026-11-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rpz/transfers/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rpz",
+                "transfers",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "rtbh",
+      "item": [
+        {
+          "name": "Tabel detail RTBH per ISP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List ISP per kategori ISP Tidak Sinkronisasi RTBH",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/alerts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "alerts"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Data PDF Bukti Keterlambatan Sinkronisasi RTBH per ISP",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/alerts/:isp/proof",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "alerts",
+                ":isp",
+                "proof"
+              ],
+              "variable": [
+                {
+                  "key": "isp",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel ISP tidak sinkronisasi RTBH per kategori (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bucket\": \"90d\",\n  \"search\": \"Laxo\",\n  \"sort_by\": \"days_not_synced\",\n  \"category\": \"90d\",\n  \"sort_dir\": \"desc\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/alerts/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "alerts",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan ISP Tidak Sinkronisasi RTBH",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/alerts/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "alerts",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Grafik sinkronisasi RTBH per periode",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/chart",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "chart"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel grafik sinkronisasi RTBH per periode (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"period\": \"monthly\",\n  \"end_date\": \"2026-11-30\",\n  \"start_date\": \"2025-12-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/chart/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "chart",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Menu Error RTBH per ISP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/errors",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "errors"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel menu Error RTBH per ISP (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"city\": \"31.71\",\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"search\": \"Hold timer\",\n  \"source\": \"rtbh2\",\n  \"end_date\": \"2026-11-07\",\n  \"province\": \"31\",\n  \"ip_address\": \"103.70.\",\n  \"start_date\": \"2026-11-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/errors/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "errors",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel tabel detail RTBH (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"status\": \"Established\",\n  \"end_date\": \"2026-07-31\",\n  \"province\": \"31\",\n  \"ip_address\": \"124.153.\",\n  \"start_date\": \"2026-05-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List IP sync RTBH untuk popup Total IP / Established / Passive (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/ip",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "ip"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel list IP sync RTBH (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"search\": \"Indosat\",\n  \"status\": \"Established\",\n  \"end_date\": \"2026-11-07\",\n  \"province\": \"31\",\n  \"ip_address\": \"103.70.\",\n  \"start_date\": \"2026-11-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/ip/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "ip",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Daftar IP per ISP dengan statistik putus/pulih (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/ips",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "ips"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List ISP sync RTBH untuk popup Total ISP Sync (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/isp",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "isp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel list ISP sync RTBH (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"isp_id\": \"019a0f3c-6b2e-7c1d-9f4e-2a1b3c4d5e6f\",\n  \"status\": \"Established\",\n  \"end_date\": \"2026-07-31\",\n  \"province\": \"31\",\n  \"ip_address\": \"124.153.\",\n  \"start_date\": \"2026-05-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/isp/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "isp",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan status satu IP per source RTBH (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/sources",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "sources"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Riwayat perubahan status satu IP (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/statuses",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "statuses"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan RTBH (cardboard & donut)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List ISP per kategori Status Sinkronisasi RTBH",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/sync-status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "sync-status"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ringkasan Status Sinkronisasi ISP RTBH",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/sync-status/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "sync-status",
+                "summary"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel ISP Status Sinkronisasi RTBH per kategori (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bucket\": \"lt_30\",\n  \"sort_by\": \"days_not_synced\",\n  \"category\": \"lt_30\",\n  \"sort_dir\": \"asc\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/rtbh/synced/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rtbh",
+                "synced",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "sync",
+      "item": [
+        {
+          "name": "Refresh Sync per halaman (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"scope\": \"rpz\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sync",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "sync"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Status sync per scope halaman",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sync/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "sync",
+                "status"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "sync-logs",
+      "item": [
+        {
+          "name": "List riwayat penarikan log RPZ & RTBH (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sync-logs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "sync-logs"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Export Excel sync log (async)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"period\": 13,\n  \"search\": \"13.00\",\n  \"source\": \"rpz\",\n  \"status\": \"failed\",\n  \"trigger\": \"manual\",\n  \"end_date\": \"2026-10-29\",\n  \"start_date\": \"2026-10-01\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/sync-logs/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "sync-logs",
+                "export"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "item": [
+        {
+          "name": "Tambah pengguna",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"TEST - Manajemen Pengguna\",\n  \"role\": \"readonly\",\n  \"email\": \"test.pengguna@komdigi.go.id\",\n  \"password\": \"Password123\",\n  \"password_confirmation\": \"Password123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "List pengguna (pagination)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Hapus pengguna",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ubah pengguna",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"TEST - Manajemen Pengguna Edit\",\n  \"role\": \"readonly\",\n  \"email\": \"test.pengguna@komdigi.go.id\",\n  \"password\": \"PasswordBaru123\",\n  \"password_confirmation\": \"PasswordBaru123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Detail pengguna",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ubah profil (nama & email)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"TEST - Profil Super Admin\",\n  \"email\": \"superadmin@komdigi.go.id\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Lihat profil",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Perbarui password",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{token}}"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"password\": \"PasswordBaru123\",\n  \"current_password\": \"Password123\",\n  \"password_confirmation\": \"PasswordBaru123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/profile/password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "profile",
+                "password"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://specbridge.unictive.net/mock/komdigi-dashboard-isp-synch/api-version-1/v1"
+    },
+    {
+      "key": "token",
+      "value": "your-token"
+    },
+    {
+      "key": "apiKey",
+      "value": "your-api-key"
+    },
+    {
+      "key": "username",
+      "value": "username"
+    },
+    {
+      "key": "password",
+      "value": "password"
+    }
+  ]
+}
