@@ -6,8 +6,11 @@
     "path": "as-comparisons",
     "url": "as-comparisons",
     "status": 200,
-    "ms": 1025,
+    "ms": 1154,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -71,8 +74,11 @@
     "path": "as-comparisons/summary",
     "url": "as-comparisons/summary",
     "status": 200,
-    "ms": 496,
+    "ms": 628,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -92,16 +98,19 @@
     "path": "audit-logs",
     "url": "audit-logs",
     "status": 200,
-    "ms": 45,
+    "ms": 692,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Data audit log berhasil diambil",
       "data": [
         {
-          "id": 12732,
-          "created_at": "2026-12-14 11:44:52",
+          "id": 12769,
+          "created_at": "2026-12-14 13:10:04",
           "user_name": "Said Testing V1",
           "user_email": "saidunictive@gmail.com",
           "action": "login",
@@ -112,20 +121,8 @@
           "ip_address": "10.202.0.1"
         },
         {
-          "id": 12731,
-          "created_at": "2026-12-14 11:43:17",
-          "user_name": "Said Testing V1",
-          "user_email": "saidunictive@gmail.com",
-          "action": "login",
-          "action_label": "Login",
-          "module": "autentikasi",
-          "module_label": "Autentikasi",
-          "description": "Login (saidunictive@gmail.com) berhasil",
-          "ip_address": "10.202.0.1"
-        },
-        {
-          "id": 12730,
-          "created_at": "2026-12-14 11:42:54",
+          "id": 12767,
+          "created_at": "2026-12-14 11:46:19",
           "user_name": "Said Testing V1",
           "user_email": "saidunictive@gmail.com",
           "action": "logout",
@@ -134,20 +131,32 @@
           "module_label": "Autentikasi",
           "description": "Logout berhasil",
           "ip_address": "10.202.0.1"
+        },
+        {
+          "id": 12765,
+          "created_at": "2026-12-14 11:46:19",
+          "user_name": null,
+          "user_email": null,
+          "action": "update",
+          "action_label": "Update",
+          "module": "autentikasi",
+          "module_label": "Autentikasi",
+          "description": "Reset password melalui link email (saidunictive@gmail.com) gagal",
+          "ip_address": "10.202.0.1"
         }
       ],
       "links": {
         "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/audit-logs?page=1",
-        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/audit-logs?page=114",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/audit-logs?page=115",
         "prev": null,
         "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/audit-logs?page=2"
       },
       "meta": {
         "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/audit-logs",
         "current_page": 1,
-        "last_page": 114,
+        "last_page": 115,
         "per_page": 15,
-        "total": 1705,
+        "total": 1719,
         "from": 1,
         "to": 15
       }
@@ -160,8 +169,11 @@
     "path": "isp-logs",
     "url": "isp-logs",
     "status": 200,
-    "ms": 309,
+    "ms": 59,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -246,8 +258,11 @@
     "path": "isps",
     "url": "isps",
     "status": 200,
-    "ms": 348,
+    "ms": 380,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -326,8 +341,11 @@
     "path": "isps/map",
     "url": "isps/map",
     "status": 200,
-    "ms": 581,
+    "ms": 54,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -414,8 +432,11 @@
     "path": "isps/service-map",
     "url": "isps/service-map",
     "status": 200,
-    "ms": 96,
+    "ms": 40,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -502,8 +523,11 @@
     "path": "new-ips",
     "url": "new-ips",
     "status": 200,
-    "ms": 40,
+    "ms": 74,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -518,8 +542,11 @@
     "path": "new-ips/summary",
     "url": "new-ips/summary",
     "status": 200,
-    "ms": 38,
+    "ms": 554,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -567,8 +594,11 @@
     "path": "new-ips/trend",
     "url": "new-ips/trend",
     "status": 200,
-    "ms": 3124,
+    "ms": 3679,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -615,34 +645,17 @@
     }
   },
   {
-    "group": "new-ips",
-    "name": "Detail IP baru per bulan (pagination)",
-    "method": "GET",
-    "path": "new-ips/trend/ips",
-    "url": "new-ips/trend/ips",
-    "status": 422,
-    "ms": 202,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "month": [
-          "The month field is required."
-        ]
-      }
-    }
-  },
-  {
     "group": "options",
     "name": "Opsi aksi audit log",
     "method": "GET",
     "path": "options/audit-actions",
     "url": "options/audit-actions",
     "status": 200,
-    "ms": 72,
+    "ms": 277,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -670,8 +683,11 @@
     "path": "options/audit-modules",
     "url": "options/audit-modules",
     "status": 200,
-    "ms": 263,
+    "ms": 31,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -699,8 +715,11 @@
     "path": "options/cities",
     "url": "options/cities",
     "status": 200,
-    "ms": 153,
+    "ms": 2060,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -731,8 +750,11 @@
     "path": "options/isp-log-endpoints",
     "url": "options/isp-log-endpoints",
     "status": 200,
-    "ms": 94,
+    "ms": 39,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -756,8 +778,11 @@
     "path": "options/isp-log-statuses",
     "url": "options/isp-log-statuses",
     "status": 200,
-    "ms": 63,
+    "ms": 60,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -781,8 +806,11 @@
     "path": "options/isp-log-triggers",
     "url": "options/isp-log-triggers",
     "status": 200,
-    "ms": 286,
+    "ms": 30,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -810,8 +838,11 @@
     "path": "options/isps",
     "url": "options/isps",
     "status": 200,
-    "ms": 1381,
+    "ms": 117,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -839,8 +870,11 @@
     "path": "options/provinces",
     "url": "options/provinces",
     "status": 200,
-    "ms": 42,
+    "ms": 39,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -871,8 +905,11 @@
     "path": "options/roles",
     "url": "options/roles",
     "status": 200,
-    "ms": 127,
+    "ms": 33,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -896,8 +933,11 @@
     "path": "options/rpz-errors",
     "url": "options/rpz-errors",
     "status": 200,
-    "ms": 32,
+    "ms": 38,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -925,8 +965,11 @@
     "path": "options/rpz-serial-statuses",
     "url": "options/rpz-serial-statuses",
     "status": 200,
-    "ms": 56,
+    "ms": 50,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -954,8 +997,11 @@
     "path": "options/sync-log-periods",
     "url": "options/sync-log-periods",
     "status": 200,
-    "ms": 33,
+    "ms": 32,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -983,8 +1029,11 @@
     "path": "options/sync-log-sources",
     "url": "options/sync-log-sources",
     "status": 200,
-    "ms": 35,
+    "ms": 29,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1008,8 +1057,11 @@
     "path": "options/sync-log-statuses",
     "url": "options/sync-log-statuses",
     "status": 200,
-    "ms": 28,
+    "ms": 35,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1033,8 +1085,11 @@
     "path": "options/sync-log-triggers",
     "url": "options/sync-log-triggers",
     "status": 200,
-    "ms": 29,
+    "ms": 31,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1062,8 +1117,11 @@
     "path": "rpz",
     "url": "rpz",
     "status": 200,
-    "ms": 99,
+    "ms": 223,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1182,36 +1240,16 @@
   },
   {
     "group": "rpz",
-    "name": "List ISP per kategori ISP Tidak Sinkronisasi RPZ",
-    "method": "GET",
-    "path": "rpz/alerts",
-    "url": "rpz/alerts",
-    "status": 422,
-    "ms": 312,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "category": [
-          "The category field is required when bucket is not present."
-        ],
-        "bucket": [
-          "The bucket field is required when category is not present."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rpz",
     "name": "Ringkasan ISP Tidak Sinkronisasi RPZ",
     "method": "GET",
     "path": "rpz/alerts/summary",
     "url": "rpz/alerts/summary",
     "status": 200,
-    "ms": 260,
+    "ms": 36,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1245,54 +1283,105 @@
   },
   {
     "group": "rpz",
-    "name": "Log percobaan transfer RPZ satu IP (pagination)",
-    "method": "GET",
-    "path": "rpz/attempts",
-    "url": "rpz/attempts",
-    "status": 422,
-    "ms": 56,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "ip_address": [
-          "The ip address field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rpz",
-    "name": "Grafik sinkronisasi RPZ per periode",
-    "method": "GET",
-    "path": "rpz/chart",
-    "url": "rpz/chart",
-    "status": 422,
-    "ms": 224,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "period": [
-          "The period field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rpz",
     "name": "Menu Error RPZ per ISP (pagination)",
     "method": "GET",
     "path": "rpz/errors",
     "url": "rpz/errors",
-    "status": 408,
-    "ms": 30781,
-    "content_type": "text/html; charset=utf-8",
-    "body": "[text/html; charset=utf-8, 0 bytes]"
+    "status": 200,
+    "ms": 28074,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data error RPZ berhasil diambil",
+      "data": [
+        {
+          "id": "01a19f4e-6c75-739d-b0a3-d19ef09c82e9",
+          "isp_id": "01a19f4e-6c75-739d-b0a3-d19ef09c82e9",
+          "last_error_at": "2026-12-08 14:10",
+          "as_number": "AS45725",
+          "isp_name": "PT Kings Network Indonesia",
+          "ip_addresses": [
+            "202.150.161.210",
+            "202.150.172.254"
+          ],
+          "serials": [
+            26120801,
+            26120800,
+            26120703
+          ],
+          "method": "AXFR",
+          "error": "connection_reset",
+          "total_errors": 733048,
+          "first_error_at": "2026-01-15 00:09",
+          "city": "KOTA BEKASI",
+          "province": "Jawa Barat",
+          "source": "feed1"
+        },
+        {
+          "id": "160.30.224.224",
+          "isp_id": null,
+          "last_error_at": "2026-12-08 14:10",
+          "as_number": null,
+          "isp_name": "Tidak Teridentifikasi",
+          "ip_addresses": [
+            "160.30.224.224"
+          ],
+          "serials": [
+            26120801,
+            26120800,
+            26120703
+          ],
+          "method": "AXFR",
+          "error": "connection_reset",
+          "total_errors": 94816,
+          "first_error_at": "2026-04-20 23:28",
+          "city": null,
+          "province": null,
+          "source": "feed3"
+        },
+        {
+          "id": "160.30.225.225",
+          "isp_id": null,
+          "last_error_at": "2026-12-08 14:10",
+          "as_number": null,
+          "isp_name": "Tidak Teridentifikasi",
+          "ip_addresses": [
+            "160.30.225.225"
+          ],
+          "serials": [
+            26120801,
+            26120800,
+            26120703
+          ],
+          "method": "AXFR",
+          "error": "connection_reset",
+          "total_errors": 94654,
+          "first_error_at": "2026-04-20 23:35",
+          "city": null,
+          "province": null,
+          "source": "feed3"
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/errors?page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/errors?page=92",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/errors?page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/errors",
+        "current_page": 1,
+        "last_page": 92,
+        "per_page": 15,
+        "total": 1372,
+        "from": 1,
+        "to": 15
+      }
+    }
   },
   {
     "group": "rpz",
@@ -1300,37 +1389,13 @@
     "method": "GET",
     "path": "rpz/errors/summary",
     "url": "rpz/errors/summary",
-    "status": 200,
-    "ms": 8820,
-    "content_type": "application/json",
-    "body": {
-      "success": true,
-      "code": "SUCCESS",
-      "message": "Ringkasan error RPZ berhasil diambil",
-      "data": {
-        "total_isp": 498,
-        "total_ip": 1665,
-        "total_errors": 3524837,
-        "last_error_at": "2026-12-08 14:10:39",
-        "by_error": [
-          {
-            "error": "connection_reset",
-            "label": "Connection Reset",
-            "total": 3290222
-          },
-          {
-            "error": "operation_canceled",
-            "label": "Operation Canceled",
-            "total": 219435
-          },
-          {
-            "error": "timed_out",
-            "label": "Timed Out",
-            "total": 15180
-          }
-        ]
-      }
-    }
+    "status": 408,
+    "ms": 30887,
+    "content_type": "text/html; charset=utf-8",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": "[text/html; charset=utf-8, 0 bytes]"
   },
   {
     "group": "rpz",
@@ -1339,8 +1404,11 @@
     "path": "rpz/ip",
     "url": "rpz/ip",
     "status": 200,
-    "ms": 974,
+    "ms": 87,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1405,36 +1473,16 @@
   },
   {
     "group": "rpz",
-    "name": "Daftar IP per ISP dengan hitungan percobaan transfer (pagination)",
-    "method": "GET",
-    "path": "rpz/ips",
-    "url": "rpz/ips",
-    "status": 422,
-    "ms": 141,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "isp_id": [
-          "The isp id field is required when ip address is not present."
-        ],
-        "ip_address": [
-          "The ip address field is required when isp id is not present."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rpz",
     "name": "List ISP sync RPZ untuk popup Total ISP Sync (pagination)",
     "method": "GET",
     "path": "rpz/isp",
     "url": "rpz/isp",
     "status": 200,
-    "ms": 1104,
+    "ms": 58,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1504,8 +1552,11 @@
     "path": "rpz/master-serials",
     "url": "rpz/master-serials",
     "status": 200,
-    "ms": 2510,
+    "ms": 2187,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1552,33 +1603,16 @@
   },
   {
     "group": "rpz",
-    "name": "Ringkasan serial master untuk satu IP: hitungan percobaan per serial, serial yang tidak pernah dicoba = not_synced (pagination)",
-    "method": "GET",
-    "path": "rpz/serials",
-    "url": "rpz/serials",
-    "status": 422,
-    "ms": 279,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "ip_address": [
-          "The ip address field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rpz",
     "name": "Ringkasan RPZ (cardboard & donut)",
     "method": "GET",
     "path": "rpz/summary",
     "url": "rpz/summary",
     "status": 200,
-    "ms": 758,
+    "ms": 10433,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1593,33 +1627,16 @@
   },
   {
     "group": "rpz",
-    "name": "List ISP per kategori Status Sinkronisasi RPZ",
-    "method": "GET",
-    "path": "rpz/sync-status",
-    "url": "rpz/sync-status",
-    "status": 422,
-    "ms": 195,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "category": [
-          "The category field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rpz",
     "name": "Ringkasan Status Sinkronisasi ISP RPZ",
     "method": "GET",
     "path": "rpz/sync-status/summary",
     "url": "rpz/sync-status/summary",
     "status": 200,
-    "ms": 187,
+    "ms": 62,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1657,8 +1674,11 @@
     "path": "rpz/transfers",
     "url": "rpz/transfers",
     "status": 200,
-    "ms": 321,
+    "ms": 385,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1728,8 +1748,11 @@
     "path": "rtbh",
     "url": "rtbh",
     "status": 200,
-    "ms": 295,
+    "ms": 1375,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -1845,86 +1868,17 @@
   },
   {
     "group": "rtbh",
-    "name": "List ISP per kategori ISP Tidak Sinkronisasi RTBH",
-    "method": "GET",
-    "path": "rtbh/alerts",
-    "url": "rtbh/alerts",
-    "status": 422,
-    "ms": 139,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "category": [
-          "The category field is required when bucket is not present."
-        ],
-        "bucket": [
-          "The bucket field is required when category is not present."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rtbh",
     "name": "Ringkasan ISP Tidak Sinkronisasi RTBH",
     "method": "GET",
     "path": "rtbh/alerts/summary",
     "url": "rtbh/alerts/summary",
-    "status": 200,
-    "ms": 2252,
-    "content_type": "application/json",
-    "body": {
-      "success": true,
-      "code": "SUCCESS",
-      "message": "Ringkasan ISP tidak sinkron RTBH berhasil diambil",
-      "data": {
-        "total_isp": 966,
-        "total_not_synced": 423,
-        "data_as_of": "2026-12-06 23:59",
-        "categories": [
-          {
-            "key": "never",
-            "label": "Tidak Pernah Sinkronisasi",
-            "total": 303,
-            "percentage": 31.4
-          },
-          {
-            "key": "90d",
-            "label": "Tidak Sinkron Lebih 90 Hari",
-            "total": 0,
-            "percentage": 0
-          },
-          {
-            "key": "60d",
-            "label": "Tidak Sinkron 60 - 90 Hari",
-            "total": 94,
-            "percentage": 9.7
-          }
-        ]
-      }
-    }
-  },
-  {
-    "group": "rtbh",
-    "name": "Grafik sinkronisasi RTBH per periode",
-    "method": "GET",
-    "path": "rtbh/chart",
-    "url": "rtbh/chart",
-    "status": 422,
-    "ms": 37,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "period": [
-          "The period field is required."
-        ]
-      }
-    }
+    "status": 408,
+    "ms": 30408,
+    "content_type": "text/html; charset=utf-8",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": "[text/html; charset=utf-8, 0 bytes]"
   },
   {
     "group": "rtbh",
@@ -1933,8 +1887,11 @@
     "path": "rtbh/errors",
     "url": "rtbh/errors",
     "status": 200,
-    "ms": 4834,
+    "ms": 29181,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2016,8 +1973,11 @@
     "path": "rtbh/ip",
     "url": "rtbh/ip",
     "status": 200,
-    "ms": 317,
+    "ms": 332,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2085,36 +2045,16 @@
   },
   {
     "group": "rtbh",
-    "name": "Daftar IP per ISP dengan statistik putus/pulih (pagination)",
-    "method": "GET",
-    "path": "rtbh/ips",
-    "url": "rtbh/ips",
-    "status": 422,
-    "ms": 123,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "isp_id": [
-          "The isp id field is required when ip address is not present."
-        ],
-        "ip_address": [
-          "The ip address field is required when isp id is not present."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rtbh",
     "name": "List ISP sync RTBH untuk popup Total ISP Sync (pagination)",
     "method": "GET",
     "path": "rtbh/isp",
     "url": "rtbh/isp",
     "status": 200,
-    "ms": 58,
+    "ms": 4035,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2182,53 +2122,16 @@
   },
   {
     "group": "rtbh",
-    "name": "Ringkasan status satu IP per source RTBH (pagination)",
-    "method": "GET",
-    "path": "rtbh/sources",
-    "url": "rtbh/sources",
-    "status": 422,
-    "ms": 362,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "ip_address": [
-          "The ip address field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rtbh",
-    "name": "Riwayat perubahan status satu IP (pagination)",
-    "method": "GET",
-    "path": "rtbh/statuses",
-    "url": "rtbh/statuses",
-    "status": 422,
-    "ms": 45,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "ip_address": [
-          "The ip address field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rtbh",
     "name": "Ringkasan RTBH (cardboard & donut)",
     "method": "GET",
     "path": "rtbh/summary",
     "url": "rtbh/summary",
     "status": 200,
-    "ms": 45,
+    "ms": 80,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2243,33 +2146,16 @@
   },
   {
     "group": "rtbh",
-    "name": "List ISP per kategori Status Sinkronisasi RTBH",
-    "method": "GET",
-    "path": "rtbh/sync-status",
-    "url": "rtbh/sync-status",
-    "status": 422,
-    "ms": 36,
-    "content_type": "application/json",
-    "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "The given data was invalid.",
-      "error": {
-        "category": [
-          "The category field is required."
-        ]
-      }
-    }
-  },
-  {
-    "group": "rtbh",
     "name": "Ringkasan Status Sinkronisasi ISP RTBH",
     "method": "GET",
     "path": "rtbh/sync-status/summary",
     "url": "rtbh/sync-status/summary",
     "status": 200,
-    "ms": 431,
+    "ms": 943,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2307,8 +2193,11 @@
     "path": "sync/status",
     "url": "sync/status",
     "status": 200,
-    "ms": 66,
+    "ms": 54,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2349,8 +2238,11 @@
     "path": "sync-logs",
     "url": "sync-logs",
     "status": 200,
-    "ms": 371,
+    "ms": 61,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -2429,6 +2321,704 @@
     }
   },
   {
+    "group": "new-ips",
+    "name": "Detail IP baru per bulan (pagination)",
+    "method": "GET",
+    "path": "new-ips/trend/ips",
+    "url": "new-ips/trend/ips?month=2026-12",
+    "status": 200,
+    "ms": 1710,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Detail IP baru berhasil diambil",
+      "data": [
+        {
+          "ip_address": "163.61.82.21",
+          "type": "RTBH",
+          "type_label": "IP RTBH",
+          "isp_name": "PT.JARINGAN LINTAS SELATAN SOLUSINDO",
+          "as_number": "AS153576",
+          "first_seen_at": "2026-12-08 11:55",
+          "sync_status": "not_synced",
+          "sync_status_label": "Belum Sinkron"
+        },
+        {
+          "ip_address": "163.61.82.20",
+          "type": "RTBH",
+          "type_label": "IP RTBH",
+          "isp_name": "PT.JARINGAN LINTAS SELATAN SOLUSINDO",
+          "as_number": "AS153576",
+          "first_seen_at": "2026-12-08 11:55",
+          "sync_status": "not_synced",
+          "sync_status_label": "Belum Sinkron"
+        },
+        {
+          "ip_address": "163.61.82.19",
+          "type": "RPZ",
+          "type_label": "IP RPZ",
+          "isp_name": "PT.JARINGAN LINTAS SELATAN SOLUSINDO",
+          "as_number": "AS153576",
+          "first_seen_at": "2026-12-08 11:55",
+          "sync_status": "not_synced",
+          "sync_status_label": "Belum Sinkron"
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/new-ips/trend/ips?month=2026-12&page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/new-ips/trend/ips?month=2026-12&page=208",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/new-ips/trend/ips?month=2026-12&page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/new-ips/trend/ips",
+        "current_page": 1,
+        "last_page": 208,
+        "per_page": 15,
+        "total": 3109,
+        "from": 1,
+        "to": 15
+      }
+    }
+  },
+  {
+    "group": "rpz",
+    "name": "List ISP per kategori ISP Tidak Sinkronisasi RPZ",
+    "method": "GET",
+    "path": "rpz/alerts",
+    "url": "rpz/alerts?category=never",
+    "status": 200,
+    "ms": 71,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data alert ISP tidak sinkron RPZ berhasil diambil",
+      "data": [
+        {
+          "isp_id": "01a19f4e-6c73-7271-af6b-5dc6cfa9d367",
+          "isp_name": "airtime",
+          "as_number": "AS136861",
+          "city": "KOTA TANGERANG SELATAN",
+          "province": "Banten",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": null,
+          "days_not_synced": null
+        },
+        {
+          "isp_id": "01a19f4e-6c78-7024-bf79-386e497ca710",
+          "isp_name": "PT Abadi Lentera Wahana Indonesia",
+          "as_number": "AS150470",
+          "city": "KABUPATEN S I A K",
+          "province": "Riau",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": null,
+          "days_not_synced": null
+        },
+        {
+          "isp_id": "01a19f4e-6c78-7024-bf79-386e4a3d4e43",
+          "isp_name": "PT Abid Infotama Komputindo Utama",
+          "as_number": "AS138011",
+          "city": "KABUPATEN S I A K",
+          "province": "Riau",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": null,
+          "days_not_synced": null
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/alerts?page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/alerts?page=30",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/alerts?page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/alerts",
+        "current_page": 1,
+        "last_page": 30,
+        "per_page": 10,
+        "total": 300,
+        "from": 1,
+        "to": 10
+      }
+    }
+  },
+  {
+    "group": "rpz",
+    "name": "Log percobaan transfer RPZ satu IP (pagination)",
+    "method": "GET",
+    "path": "rpz/attempts",
+    "url": "rpz/attempts?ip_address=202.58.66.106",
+    "status": 200,
+    "ms": 29074,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Log percobaan RPZ berhasil diambil",
+      "data": [
+        {
+          "id": 5810609,
+          "source": "feed1",
+          "method": "IXFR",
+          "from_serial": 26112403,
+          "serial": 26120801,
+          "is_fallback": false,
+          "status": "success",
+          "error": null,
+          "started_at": "2026-12-08 14:10:31",
+          "ended_at": "2026-12-08 14:10:32",
+          "disconnected_days": 5,
+          "duration_secs": 0.492,
+          "records": 304840,
+          "bytes": 6861017
+        },
+        {
+          "id": 5810603,
+          "source": "feed1",
+          "method": "IXFR",
+          "from_serial": 26112403,
+          "serial": 26120801,
+          "is_fallback": false,
+          "status": "success",
+          "error": null,
+          "started_at": "2026-12-08 14:09:03",
+          "ended_at": "2026-12-08 14:09:04",
+          "disconnected_days": 5,
+          "duration_secs": 0.496,
+          "records": 304840,
+          "bytes": 6861017
+        },
+        {
+          "id": 5810592,
+          "source": "feed1",
+          "method": "IXFR",
+          "from_serial": 26112403,
+          "serial": 26120801,
+          "is_fallback": false,
+          "status": "success",
+          "error": null,
+          "started_at": "2026-12-08 14:07:43",
+          "ended_at": "2026-12-08 14:07:44",
+          "disconnected_days": 5,
+          "duration_secs": 0.556,
+          "records": 304840,
+          "bytes": 6861017
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/attempts?ip_address=202.58.66.106&page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/attempts?ip_address=202.58.66.106&page=521",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/attempts?ip_address=202.58.66.106&page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/attempts",
+        "current_page": 1,
+        "last_page": 521,
+        "per_page": 25,
+        "total": 13014,
+        "from": 1,
+        "to": 25,
+        "summary": {
+          "total": 13014,
+          "success": 13011,
+          "failed": 3,
+          "process": 0,
+          "duration": 226,
+          "fallback": 0,
+          "first_success_at": "2026-11-24 13:39:36",
+          "records": 304840
+        }
+      }
+    }
+  },
+  {
+    "group": "rpz",
+    "name": "Grafik sinkronisasi RPZ per periode",
+    "method": "GET",
+    "path": "rpz/chart",
+    "url": "rpz/chart?period=monthly",
+    "status": 200,
+    "ms": 3439,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Grafik RPZ berhasil diambil",
+      "data": [
+        {
+          "period": "2025-12",
+          "total_isp": 170,
+          "total_ip": 574,
+          "total_axfr": 312,
+          "total_ixfr": 541
+        },
+        {
+          "period": "2026-01",
+          "total_isp": 189,
+          "total_ip": 629,
+          "total_axfr": 462,
+          "total_ixfr": 569
+        },
+        {
+          "period": "2026-02",
+          "total_isp": 195,
+          "total_ip": 627,
+          "total_axfr": 455,
+          "total_ixfr": 577
+        }
+      ]
+    }
+  },
+  {
+    "group": "rpz",
+    "name": "Daftar IP per ISP dengan hitungan percobaan transfer (pagination)",
+    "method": "GET",
+    "path": "rpz/ips",
+    "url": "rpz/ips?isp_id=01a19f4e-6c73-7271-af6b-5dc6cfa9d367",
+    "status": 200,
+    "ms": 307,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data IP RPZ berhasil diambil",
+      "data": [],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/ips?isp_id=01a19f4e-6c73-7271-af6b-5dc6cfa9d367&page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/ips?isp_id=01a19f4e-6c73-7271-af6b-5dc6cfa9d367&page=1",
+        "prev": null,
+        "next": null
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/ips",
+        "current_page": 1,
+        "last_page": 1,
+        "per_page": 15,
+        "total": 0,
+        "from": null,
+        "to": null
+      }
+    }
+  },
+  {
+    "group": "rpz",
+    "name": "Ringkasan serial master untuk satu IP: hitungan percobaan per serial, serial yang tidak pernah dicoba = not_synced (pagination)",
+    "method": "GET",
+    "path": "rpz/serials",
+    "url": "rpz/serials?ip_address=202.58.66.106",
+    "status": 200,
+    "ms": 129,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Ringkasan serial RPZ berhasil diambil",
+      "data": [
+        {
+          "serial": 26120801,
+          "serial_created_at": "2026-12-08 13:01:56",
+          "status": "success",
+          "total": 46,
+          "success": 46,
+          "failed": 0,
+          "process": 0,
+          "fallback": 0,
+          "first_attempt_at": "2026-12-08 13:08:00",
+          "first_success_at": "2026-12-08 13:08:00",
+          "duration_secs": 0,
+          "last_attempt_at": "2026-12-08 14:10:31",
+          "records": 304840
+        },
+        {
+          "serial": 26120800,
+          "serial_created_at": "2026-12-08 12:57:21",
+          "status": "success",
+          "total": 7,
+          "success": 7,
+          "failed": 0,
+          "process": 0,
+          "fallback": 0,
+          "first_attempt_at": "2026-12-08 12:57:21",
+          "first_success_at": "2026-12-08 12:57:21",
+          "duration_secs": 0,
+          "last_attempt_at": "2026-12-08 13:05:54",
+          "records": 299996
+        },
+        {
+          "serial": 26120703,
+          "serial_created_at": "2026-12-07 21:32:08",
+          "status": "success",
+          "total": 650,
+          "success": 650,
+          "failed": 0,
+          "process": 0,
+          "fallback": 0,
+          "first_attempt_at": "2026-12-07 21:32:43",
+          "first_success_at": "2026-12-07 21:32:44",
+          "duration_secs": 1,
+          "last_attempt_at": "2026-12-08 12:55:48",
+          "records": 292262
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/serials?ip_address=202.58.66.106&page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/serials?ip_address=202.58.66.106&page=5",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/serials?ip_address=202.58.66.106&page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/serials",
+        "current_page": 1,
+        "last_page": 5,
+        "per_page": 15,
+        "total": 64,
+        "from": 1,
+        "to": 15
+      }
+    }
+  },
+  {
+    "group": "rpz",
+    "name": "List ISP per kategori Status Sinkronisasi RPZ",
+    "method": "GET",
+    "path": "rpz/sync-status",
+    "url": "rpz/sync-status?category=lt_30",
+    "status": 200,
+    "ms": 69,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data status sinkronisasi ISP RPZ berhasil diambil",
+      "data": [
+        {
+          "isp_id": "01a19f4e-6c76-738c-ac60-27cf0b692aeb",
+          "isp_name": "PT Mamura Inter Media",
+          "as_number": "AS141673",
+          "city": "KABUPATEN WONOGIRI",
+          "province": "Jawa Tengah",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": "2026-12-08 14:10",
+          "days_not_synced": 5
+        },
+        {
+          "isp_id": "01a19f4e-6c77-70d2-bc07-52e9df4b260b",
+          "isp_name": "PT Wahyu Adidaya Network",
+          "as_number": "AS140469",
+          "city": "KABUPATEN BANYUWANGI",
+          "province": "Jawa Timur",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": "2026-12-08 14:07",
+          "days_not_synced": 5
+        },
+        {
+          "isp_id": "01a19f4e-6c73-7271-af6b-5dc6c8977897",
+          "isp_name": "PT Terra Net Indonesia",
+          "as_number": "AS154196",
+          "city": "KABUPATEN TANGERANG",
+          "province": "Banten",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": "2026-12-08 14:02",
+          "days_not_synced": 5
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/sync-status?page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/sync-status?page=37",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/sync-status?page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rpz/sync-status",
+        "current_page": 1,
+        "last_page": 37,
+        "per_page": 10,
+        "total": 363,
+        "from": 1,
+        "to": 10
+      }
+    }
+  },
+  {
+    "group": "rtbh",
+    "name": "List ISP per kategori ISP Tidak Sinkronisasi RTBH",
+    "method": "GET",
+    "path": "rtbh/alerts",
+    "url": "rtbh/alerts",
+    "note": "query rtbh tidak didapat, dipanggil tanpa parameter",
+    "status": 422,
+    "ms": 70,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": false,
+      "code": "VALIDATION_ERROR",
+      "message": "The given data was invalid.",
+      "error": {
+        "category": [
+          "The category field is required when bucket is not present."
+        ],
+        "bucket": [
+          "The bucket field is required when category is not present."
+        ]
+      }
+    }
+  },
+  {
+    "group": "rtbh",
+    "name": "Grafik sinkronisasi RTBH per periode",
+    "method": "GET",
+    "path": "rtbh/chart",
+    "url": "rtbh/chart?period=monthly",
+    "status": 408,
+    "ms": 30392,
+    "content_type": "text/html; charset=utf-8",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": "[text/html; charset=utf-8, 0 bytes]"
+  },
+  {
+    "group": "rtbh",
+    "name": "Daftar IP per ISP dengan statistik putus/pulih (pagination)",
+    "method": "GET",
+    "path": "rtbh/ips",
+    "url": "rtbh/ips?isp_id=01a19f4e-6c76-738c-ac60-27cf1f4aecbf",
+    "status": 200,
+    "ms": 5853,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data IP RTBH berhasil diambil",
+      "data": [
+        {
+          "ip_address": "103.150.44.250",
+          "peer_name": "r698",
+          "as_number": "AS140388",
+          "city": "KABUPATEN JEMBER",
+          "province": "Jawa Timur",
+          "status": "Established",
+          "routes": 103653,
+          "down_count": 3,
+          "recovered_count": 3,
+          "avg_recovery_secs": 422,
+          "max_recovery_secs": 610,
+          "last_down_at": "2026-11-17 01:45:50",
+          "last_seen_at": "2026-12-06 23:59:01",
+          "overdue_days": 7
+        },
+        {
+          "ip_address": "103.150.44.97",
+          "peer_name": "r702",
+          "as_number": "AS140388",
+          "city": "KABUPATEN JEMBER",
+          "province": "Jawa Timur",
+          "status": "Established",
+          "routes": 103653,
+          "down_count": 3,
+          "recovered_count": 3,
+          "avg_recovery_secs": 408,
+          "max_recovery_secs": 608,
+          "last_down_at": "2026-11-17 01:45:37",
+          "last_seen_at": "2026-12-06 23:59:01",
+          "overdue_days": 7
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/ips?isp_id=01a19f4e-6c76-738c-ac60-27cf1f4aecbf&page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/ips?isp_id=01a19f4e-6c76-738c-ac60-27cf1f4aecbf&page=1",
+        "prev": null,
+        "next": null
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/ips",
+        "current_page": 1,
+        "last_page": 1,
+        "per_page": 15,
+        "total": 2,
+        "from": 1,
+        "to": 2
+      }
+    }
+  },
+  {
+    "group": "rtbh",
+    "name": "Ringkasan status satu IP per source RTBH (pagination)",
+    "method": "GET",
+    "path": "rtbh/sources",
+    "url": "rtbh/sources?ip_address=101.0.4.61",
+    "status": 200,
+    "ms": 4337,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Ringkasan status RTBH berhasil diambil",
+      "data": [
+        {
+          "source": "rtbh2",
+          "peer_name": "r307",
+          "status": "Passive",
+          "routes": null,
+          "down_count": 1,
+          "recovered_count": 0,
+          "avg_recovery_secs": null,
+          "max_recovery_secs": null,
+          "last_down_at": "2026-11-08 00:53:23",
+          "last_seen_at": "2026-12-06 23:59:01"
+        },
+        {
+          "source": "rtbh3",
+          "peer_name": "r284",
+          "status": "Established",
+          "routes": 103653,
+          "down_count": 1,
+          "recovered_count": 1,
+          "avg_recovery_secs": 92,
+          "max_recovery_secs": 92,
+          "last_down_at": "2026-10-31 14:14:56",
+          "last_seen_at": "2026-12-06 23:59:01"
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sources?ip_address=101.0.4.61&page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sources?ip_address=101.0.4.61&page=1",
+        "prev": null,
+        "next": null
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sources",
+        "current_page": 1,
+        "last_page": 1,
+        "per_page": 15,
+        "total": 2,
+        "from": 1,
+        "to": 2
+      }
+    }
+  },
+  {
+    "group": "rtbh",
+    "name": "Riwayat perubahan status satu IP (pagination)",
+    "method": "GET",
+    "path": "rtbh/statuses",
+    "url": "rtbh/statuses?ip_address=101.0.4.61",
+    "status": 408,
+    "ms": 30807,
+    "content_type": "text/html; charset=utf-8",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": "[text/html; charset=utf-8, 0 bytes]"
+  },
+  {
+    "group": "rtbh",
+    "name": "List ISP per kategori Status Sinkronisasi RTBH",
+    "method": "GET",
+    "path": "rtbh/sync-status",
+    "url": "rtbh/sync-status?category=lt_30",
+    "status": 200,
+    "ms": 932,
+    "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": {
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data status sinkronisasi ISP RTBH berhasil diambil",
+      "data": [
+        {
+          "isp_id": "01a19f4e-6c76-738c-ac60-27cf1f4aecbf",
+          "isp_name": "ARKANA",
+          "as_number": "AS140388",
+          "city": "KABUPATEN JEMBER",
+          "province": "Jawa Timur",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": "2026-12-06 23:59",
+          "days_not_synced": 7
+        },
+        {
+          "isp_id": "01a19f4e-6c74-7051-890c-54631aa16183",
+          "isp_name": "PT Abhinawa Sumberdaya Asia",
+          "as_number": "AS139388",
+          "city": "KOTA BANDUNG",
+          "province": "Jawa Barat",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": "2026-12-06 23:59",
+          "days_not_synced": 7
+        },
+        {
+          "isp_id": "01a19f4e-6c76-738c-ac60-27ceeb74a697",
+          "isp_name": "PT Adau Putra Network",
+          "as_number": "AS132649",
+          "city": "KOTA SEMARANG",
+          "province": "Jawa Tengah",
+          "status": "registered",
+          "status_label": "Terdaftar",
+          "last_sync_at": "2026-12-06 23:59",
+          "days_not_synced": 7
+        }
+      ],
+      "links": {
+        "first": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sync-status?page=1",
+        "last": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sync-status?page=55",
+        "prev": null,
+        "next": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sync-status?page=2"
+      },
+      "meta": {
+        "path": "http://stag-dashboard-rtbh.cd9.id/api/v1/rtbh/sync-status",
+        "current_page": 1,
+        "last_page": 55,
+        "per_page": 10,
+        "total": 544,
+        "from": 1,
+        "to": 10
+      }
+    }
+  },
+  {
     "group": "as-comparisons",
     "name": "Export Excel perbandingan AS Number (async)",
     "method": "POST",
@@ -2440,17 +3030,22 @@
       "ip_address": "103."
     },
     "status": 202,
-    "ms": 226,
+    "ms": 142,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "9",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export perbandingan AS Number sedang diproses",
       "data": {
-        "id": "01a272df-33db-7260-9bd8-34fc9d9dc9c3",
+        "id": "01a27330-2b18-7099-8549-fb946dddc642",
         "type": "as_comparison",
         "status": "processing",
-        "file_name": "as_comparison-20261214-114600.xlsx",
+        "file_name": "as_comparison-20261214-131426.xlsx",
         "download_url": null
       }
     }
@@ -2470,17 +3065,22 @@
       "start_date": "2026-10-01"
     },
     "status": 202,
-    "ms": 43,
+    "ms": 69,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "8",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export audit log sedang diproses",
       "data": {
-        "id": "01a272df-345a-72bf-9403-c54b666020de",
+        "id": "01a27330-3ef8-72c2-a740-027649d56a2d",
         "type": "audit_log",
         "status": "processing",
-        "file_name": "audit_log-20261214-114600.xlsx",
+        "file_name": "audit_log-20261214-131431.xlsx",
         "download_url": null
       }
     }
@@ -2500,17 +3100,22 @@
       "start_date": "2026-10-01"
     },
     "status": 202,
-    "ms": 154,
+    "ms": 308,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "7",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export ISP log sedang diproses",
       "data": {
-        "id": "01a272df-34cd-70ee-aed9-73b4190f6748",
+        "id": "01a27330-52c8-708d-a7f1-72f8daa36c67",
         "type": "isp_log",
         "status": "processing",
-        "file_name": "isp_log-20261214-114600.xlsx",
+        "file_name": "isp_log-20261214-131436.xlsx",
         "download_url": null
       }
     }
@@ -2528,17 +3133,22 @@
       "is_verified": true
     },
     "status": 202,
-    "ms": 220,
+    "ms": 527,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "6",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export Daftar ISP sedang diproses",
       "data": {
-        "id": "01a272df-353b-7205-8d38-aaef85a87a08",
+        "id": "01a27330-6955-7250-9b64-ba7e1a167096",
         "type": "isp",
         "status": "processing",
-        "file_name": "isp-20261214-114600.xlsx",
+        "file_name": "isp-20261214-131442.xlsx",
         "download_url": null
       }
     }
@@ -2557,15 +3167,20 @@
     "status": 202,
     "ms": 48,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "5",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export IP baru sedang diproses",
       "data": {
-        "id": "01a272df-3606-725c-8ec3-bcc34c78f15c",
+        "id": "01a27330-7d27-72fa-be76-8985c5d0e73b",
         "type": "new_ip",
         "status": "processing",
-        "file_name": "new_ip-20261214-114600.xlsx",
+        "file_name": "new_ip-20261214-131447.xlsx",
         "download_url": null
       }
     }
@@ -2584,17 +3199,22 @@
       "sort_dir": "desc"
     },
     "status": 202,
-    "ms": 321,
+    "ms": 39,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "4",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export ISP tidak sinkron RPZ sedang diproses",
       "data": {
-        "id": "01a272df-362d-73b3-aed5-4cd33da0b106",
+        "id": "01a27330-90ea-7010-9a38-4f3cd0ade64d",
         "type": "rpz_alert",
         "status": "processing",
-        "file_name": "rpz_alert-20261214-114600.xlsx",
+        "file_name": "rpz_alert-20261214-131452.xlsx",
         "download_url": null
       }
     }
@@ -2611,17 +3231,22 @@
       "start_date": "2025-12-01"
     },
     "status": 202,
-    "ms": 43,
+    "ms": 38,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "3",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export grafik RPZ sedang diproses",
       "data": {
-        "id": "01a272df-3774-724b-834c-0e40ad504526",
+        "id": "01a27330-a4a1-73f6-b729-0d5d5073cb3f",
         "type": "rpz_chart",
         "status": "processing",
-        "file_name": "rpz_chart-20261214-114601.xlsx",
+        "file_name": "rpz_chart-20261214-131457.xlsx",
         "download_url": null
       }
     }
@@ -2644,17 +3269,22 @@
       "start_date": "2026-11-01"
     },
     "status": 202,
-    "ms": 61,
+    "ms": 45,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "2",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export error RPZ sedang diproses",
       "data": {
-        "id": "01a272df-37b2-73cf-9bc1-c1be5ff31dbe",
+        "id": "01a27330-b859-7081-9bae-a96820d6d360",
         "type": "rpz_error",
         "status": "processing",
-        "file_name": "rpz_error-20261214-114601.xlsx",
+        "file_name": "rpz_error-20261214-131502.xlsx",
         "download_url": null
       }
     }
@@ -2674,17 +3304,22 @@
       "start_date": "2026-05-01"
     },
     "status": 202,
-    "ms": 53,
+    "ms": 65,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "1",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export RPZ sedang diproses",
       "data": {
-        "id": "01a272df-37eb-738d-8091-d429865195dc",
+        "id": "01a27330-cc19-7291-954e-aad0a9b74b0e",
         "type": "rpz",
         "status": "processing",
-        "file_name": "rpz-20261214-114601.xlsx",
+        "file_name": "rpz-20261214-131507.xlsx",
         "download_url": null
       }
     }
@@ -2705,17 +3340,22 @@
       "start_date": "2026-11-01"
     },
     "status": 202,
-    "ms": 97,
+    "ms": 35,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "0",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Export IP sync RPZ sedang diproses",
       "data": {
-        "id": "01a272df-3821-71eb-9db4-a8b977d88299",
+        "id": "01a27330-dfe3-7373-b860-9a1a111563f4",
         "type": "rpz_ip",
         "status": "processing",
-        "file_name": "rpz_ip-20261214-114601.xlsx",
+        "file_name": "rpz_ip-20261214-131512.xlsx",
         "download_url": null
       }
     }
@@ -2734,14 +3374,32 @@
       "ip_address": "202.43.",
       "start_date": "2026-05-01"
     },
-    "status": 429,
-    "ms": 100,
+    "status": 202,
+    "ms": 39,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "9",
+      "hits_429": [
+        {
+          "attempt": 1,
+          "retry_after": "9",
+          "limit": "10",
+          "remaining": "0"
+        }
+      ]
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export ISP sync RPZ sedang diproses",
+      "data": {
+        "id": "01a27331-1ac6-732b-990c-695708d6df31",
+        "type": "rpz_isp",
+        "status": "processing",
+        "file_name": "rpz_isp-20261214-131527.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2756,14 +3414,25 @@
       "category": "lt_30",
       "sort_dir": "asc"
     },
-    "status": 429,
-    "ms": 37,
+    "status": 202,
+    "ms": 83,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "8",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export Status Sinkronisasi ISP RPZ sedang diproses",
+      "data": {
+        "id": "01a27331-2ea6-73b5-84f1-ca91dbb04d13",
+        "type": "rpz_synced",
+        "status": "processing",
+        "file_name": "rpz_synced-20261214-131532.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2781,14 +3450,25 @@
       "ip_address": "202.43.",
       "start_date": "2026-11-01"
     },
-    "status": 429,
-    "ms": 38,
+    "status": 202,
+    "ms": 186,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "7",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export transfer RPZ sedang diproses",
+      "data": {
+        "id": "01a27331-42f0-717f-88b1-57cd2a4f70c0",
+        "type": "rpz_transfer",
+        "status": "processing",
+        "file_name": "rpz_transfer-20261214-131537.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2804,14 +3484,25 @@
       "category": "90d",
       "sort_dir": "desc"
     },
-    "status": 429,
-    "ms": 30,
+    "status": 202,
+    "ms": 46,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "6",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export ISP tidak sinkron RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-56a5-7396-a066-009d23d8fb3f",
+        "type": "rtbh_alert",
+        "status": "processing",
+        "file_name": "rtbh_alert-20261214-131543.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2825,14 +3516,25 @@
       "end_date": "2026-11-30",
       "start_date": "2025-12-01"
     },
-    "status": 429,
-    "ms": 192,
+    "status": 202,
+    "ms": 41,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "5",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export grafik RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-6a63-72b1-942c-8f8df2006a1c",
+        "type": "rtbh_chart",
+        "status": "processing",
+        "file_name": "rtbh_chart-20261214-131548.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2851,14 +3553,25 @@
       "ip_address": "103.70.",
       "start_date": "2026-11-01"
     },
-    "status": 429,
-    "ms": 41,
+    "status": 202,
+    "ms": 44,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "4",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export error RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-7e1d-7112-8a7d-e14dccf7301e",
+        "type": "rtbh_error",
+        "status": "processing",
+        "file_name": "rtbh_error-20261214-131553.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2875,14 +3588,25 @@
       "ip_address": "124.153.",
       "start_date": "2026-05-01"
     },
-    "status": 429,
+    "status": 202,
     "ms": 40,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "3",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-91e3-7335-836f-29e00e2d4594",
+        "type": "rtbh",
+        "status": "processing",
+        "file_name": "rtbh-20261214-131558.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2900,14 +3624,25 @@
       "ip_address": "103.70.",
       "start_date": "2026-11-01"
     },
-    "status": 429,
-    "ms": 34,
+    "status": 202,
+    "ms": 41,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "2",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export IP sync RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-a5a0-70cf-ba7e-418aaed4170a",
+        "type": "rtbh_ip",
+        "status": "processing",
+        "file_name": "rtbh_ip-20261214-131603.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2924,14 +3659,25 @@
       "ip_address": "124.153.",
       "start_date": "2026-05-01"
     },
-    "status": 429,
-    "ms": 30,
+    "status": 202,
+    "ms": 41,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "1",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export ISP sync RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-b953-7249-a601-9fe6093d6f4c",
+        "type": "rtbh_isp",
+        "status": "processing",
+        "file_name": "rtbh_isp-20261214-131608.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2946,14 +3692,25 @@
       "category": "lt_30",
       "sort_dir": "asc"
     },
-    "status": 429,
-    "ms": 275,
+    "status": 202,
+    "ms": 38,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "0",
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export Status Sinkronisasi ISP RTBH sedang diproses",
+      "data": {
+        "id": "01a27331-cd07-7168-b9e6-dd6f15d031bf",
+        "type": "rtbh_synced",
+        "status": "processing",
+        "file_name": "rtbh_synced-20261214-131613.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2971,14 +3728,32 @@
       "end_date": "2026-10-29",
       "start_date": "2026-10-01"
     },
-    "status": 429,
-    "ms": 35,
+    "status": 202,
+    "ms": 44,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "9",
+      "hits_429": [
+        {
+          "attempt": 1,
+          "retry_after": "9",
+          "limit": "10",
+          "remaining": "0"
+        }
+      ]
+    },
     "body": {
-      "success": false,
-      "code": "TOO_MANY_REQUESTS",
-      "message": "Too Many Requests",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Export sync log sedang diproses",
+      "data": {
+        "id": "01a27332-0800-7243-b1d5-2b40bca2abd1",
+        "type": "sync_log",
+        "status": "processing",
+        "file_name": "sync_log-20261214-131628.xlsx",
+        "download_url": null
+      }
     }
   },
   {
@@ -2986,20 +3761,23 @@
     "name": "Status export Excel",
     "method": "GET",
     "path": "exports/:id",
-    "url": "exports/01a272df-33db-7260-9bd8-34fc9d9dc9c3",
+    "url": "exports/01a27330-2b18-7099-8549-fb946dddc642",
     "status": 200,
-    "ms": 272,
+    "ms": 24,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Status export berhasil diambil",
       "data": {
-        "id": "01a272df-33db-7260-9bd8-34fc9d9dc9c3",
+        "id": "01a27330-2b18-7099-8549-fb946dddc642",
         "type": "as_comparison",
         "status": "done",
-        "file_name": "as_comparison-20261214-114600.xlsx",
-        "download_url": "https://stag-dashboard-rtbh.cd9.id/api/v1/exports/01a272df-33db-7260-9bd8-34fc9d9dc9c3/download"
+        "file_name": "as_comparison-20261214-131426.xlsx",
+        "download_url": "https://stag-dashboard-rtbh.cd9.id/api/v1/exports/01a27330-2b18-7099-8549-fb946dddc642/download"
       }
     }
   },
@@ -3008,11 +3786,14 @@
     "name": "Unduh file export Excel",
     "method": "GET",
     "path": "exports/:id/download",
-    "url": "exports/01a272df-33db-7260-9bd8-34fc9d9dc9c3/download",
+    "url": "exports/01a27330-2b18-7099-8549-fb946dddc642/download",
     "status": 200,
-    "ms": 1283,
+    "ms": 52,
     "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "body": "[application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6275 bytes]"
+    "rate_limit": {
+      "hits_429": []
+    },
+    "body": "[application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 6276 bytes]"
   },
   {
     "group": "isp-logs",
@@ -3021,8 +3802,11 @@
     "path": "isp-logs/:id",
     "url": "isp-logs/1389",
     "status": 200,
-    "ms": 357,
+    "ms": 38,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3060,8 +3844,11 @@
     "path": "rpz/alerts/:isp/proof",
     "url": "rpz/alerts/01a19f4e-6c73-7271-af6b-5dc6cfa9d367/proof",
     "status": 200,
-    "ms": 113,
+    "ms": 933,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3109,15 +3896,53 @@
     "name": "Data PDF Bukti Keterlambatan Sinkronisasi RTBH per ISP",
     "method": "GET",
     "path": "rtbh/alerts/:isp/proof",
-    "url": "rtbh/alerts/01a19f4e-6c73-7271-af6b-5dc6cfa9d367/proof",
-    "status": 422,
-    "ms": 78,
+    "url": "rtbh/alerts/01a19f4e-6c76-738c-ac60-27cf1f4aecbf/proof",
+    "status": 200,
+    "ms": 1609,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
-      "success": false,
-      "code": "VALIDATION_ERROR",
-      "message": "ISP tidak memiliki IP RTBH yang terdaftar",
-      "error": null
+      "success": true,
+      "code": "SUCCESS",
+      "message": "Data bukti keterlambatan sinkronisasi RTBH berhasil diambil",
+      "data": {
+        "data_as_of": "2026-12-06 23:59",
+        "isp": {
+          "id": "01a19f4e-6c76-738c-ac60-27cf1f4aecbf",
+          "name": "ARKANA",
+          "as_number": "AS140388",
+          "city": "KABUPATEN JEMBER",
+          "province": "Jawa Timur"
+        },
+        "ips": [
+          {
+            "ip_address": "103.150.44.250",
+            "days_not_synced": 7,
+            "last_success_at": "2026-12-06 23:59:01",
+            "status": "Established",
+            "routes": 103653,
+            "prefix": 103653,
+            "down_count": 3,
+            "recovered_count": 3,
+            "last_error": null,
+            "last_attempt_at": "2026-12-06 23:59:01"
+          },
+          {
+            "ip_address": "103.150.44.97",
+            "days_not_synced": 7,
+            "last_success_at": "2026-12-06 23:59:01",
+            "status": "Established",
+            "routes": 103653,
+            "prefix": 103653,
+            "down_count": 3,
+            "recovered_count": 3,
+            "last_error": null,
+            "last_attempt_at": "2026-12-06 23:59:01"
+          }
+        ]
+      }
     }
   },
   {
@@ -3129,24 +3954,27 @@
     "req": {
       "name": "TEST - Manajemen Pengguna",
       "role": "readonly",
-      "email": "qa.doc.1797223494940@komdigi.go.id",
+      "email": "qa.doc.1797228605270@komdigi.go.id",
       "password": "***",
       "password_confirmation": "***"
     },
     "status": 201,
-    "ms": 830,
+    "ms": 415,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Pengguna berhasil ditambahkan",
       "data": {
-        "id": "01a272df-66f4-714c-a3f5-903dd1ea6d39",
+        "id": "01a27332-13bc-7201-a65e-d161aeb845be",
         "name": "TEST - Manajemen Pengguna",
-        "email": "qa.doc.1797223494940@komdigi.go.id",
+        "email": "qa.doc.1797228605270@komdigi.go.id",
         "role": "Guest",
-        "created_at": "2026-12-14 11:46:13",
-        "updated_at": "2026-12-14 11:46:13"
+        "created_at": "2026-12-14 13:16:31",
+        "updated_at": "2026-12-14 13:16:31"
       }
     }
   },
@@ -3157,20 +3985,23 @@
     "path": "users",
     "url": "users",
     "status": 200,
-    "ms": 89,
+    "ms": 41,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Data pengguna berhasil diambil",
       "data": [
         {
-          "id": "01a272df-66f4-714c-a3f5-903dd1ea6d39",
+          "id": "01a27332-13bc-7201-a65e-d161aeb845be",
           "name": "TEST - Manajemen Pengguna",
-          "email": "qa.doc.1797223494940@komdigi.go.id",
+          "email": "qa.doc.1797228605270@komdigi.go.id",
           "role": "Guest",
-          "created_at": "2026-12-14 11:46:13",
-          "updated_at": "2026-12-14 11:46:13"
+          "created_at": "2026-12-14 13:16:31",
+          "updated_at": "2026-12-14 13:16:31"
         },
         {
           "id": "01a1c965-0559-738e-b184-0cafc5d7ff77",
@@ -3211,21 +4042,24 @@
     "name": "Detail pengguna",
     "method": "GET",
     "path": "users/:id",
-    "url": "users/01a272df-66f4-714c-a3f5-903dd1ea6d39",
+    "url": "users/01a27332-13bc-7201-a65e-d161aeb845be",
     "status": 200,
-    "ms": 91,
+    "ms": 35,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Detail pengguna berhasil diambil",
       "data": {
-        "id": "01a272df-66f4-714c-a3f5-903dd1ea6d39",
+        "id": "01a27332-13bc-7201-a65e-d161aeb845be",
         "name": "TEST - Manajemen Pengguna",
-        "email": "qa.doc.1797223494940@komdigi.go.id",
+        "email": "qa.doc.1797228605270@komdigi.go.id",
         "role": "Guest",
-        "created_at": "2026-12-14 11:46:13",
-        "updated_at": "2026-12-14 11:46:13"
+        "created_at": "2026-12-14 13:16:31",
+        "updated_at": "2026-12-14 13:16:31"
       }
     }
   },
@@ -3236,8 +4070,11 @@
     "path": "users/profile",
     "url": "users/profile",
     "status": 200,
-    "ms": 299,
+    "ms": 32,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3257,28 +4094,31 @@
     "name": "Ubah pengguna",
     "method": "PUT",
     "path": "users/:id",
-    "url": "users/01a272df-66f4-714c-a3f5-903dd1ea6d39",
+    "url": "users/01a27332-13bc-7201-a65e-d161aeb845be",
     "req": {
       "name": "TEST - Manajemen Pengguna Edit",
       "role": "readonly",
-      "email": "qa.doc.1797223494940@komdigi.go.id",
+      "email": "qa.doc.1797228605270@komdigi.go.id",
       "password": "***",
       "password_confirmation": "***"
     },
     "status": 200,
-    "ms": 682,
+    "ms": 2127,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
       "message": "Pengguna berhasil diperbarui",
       "data": {
-        "id": "01a272df-66f4-714c-a3f5-903dd1ea6d39",
+        "id": "01a27332-13bc-7201-a65e-d161aeb845be",
         "name": "TEST - Manajemen Pengguna Edit",
-        "email": "qa.doc.1797223494940@komdigi.go.id",
+        "email": "qa.doc.1797228605270@komdigi.go.id",
         "role": "Guest",
-        "created_at": "2026-12-14 11:46:13",
-        "updated_at": "2026-12-14 11:46:14"
+        "created_at": "2026-12-14 13:16:31",
+        "updated_at": "2026-12-14 13:16:31"
       }
     }
   },
@@ -3294,8 +4134,11 @@
       "email": "saidunictive@gmail.com"
     },
     "status": 200,
-    "ms": 137,
+    "ms": 40,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3323,8 +4166,11 @@
       "password_confirmation": "***"
     },
     "status": 422,
-    "ms": 273,
+    "ms": 474,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": false,
       "code": "VALIDATION_ERROR",
@@ -3341,10 +4187,13 @@
     "name": "Hapus pengguna",
     "method": "DELETE",
     "path": "users/:id",
-    "url": "users/01a272df-66f4-714c-a3f5-903dd1ea6d39",
+    "url": "users/01a27332-13bc-7201-a65e-d161aeb845be",
     "status": 200,
-    "ms": 137,
+    "ms": 213,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3370,8 +4219,13 @@
       "recaptcha_token": "***"
     },
     "status": 200,
-    "ms": 503,
+    "ms": 2921,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "5",
+      "remaining": "4",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3392,8 +4246,13 @@
       "recaptcha_token": "***"
     },
     "status": 200,
-    "ms": 1572,
+    "ms": 265,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "10",
+      "remaining": "8",
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3420,8 +4279,11 @@
     "path": "auth/me",
     "url": "auth/me",
     "status": 200,
-    "ms": 281,
+    "ms": 1229,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3450,8 +4312,13 @@
       "password_confirmation": "***"
     },
     "status": 422,
-    "ms": 314,
+    "ms": 258,
     "content_type": "application/json",
+    "rate_limit": {
+      "limit": "5",
+      "remaining": "2",
+      "hits_429": []
+    },
     "body": {
       "success": false,
       "code": "VALIDATION_ERROR",
@@ -3466,8 +4333,11 @@
     "path": "auth/refresh",
     "url": "auth/refresh",
     "status": 200,
-    "ms": 31,
+    "ms": 41,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
@@ -3494,8 +4364,11 @@
     "path": "auth/logout",
     "url": "auth/logout",
     "status": 200,
-    "ms": 34,
+    "ms": 118,
     "content_type": "application/json",
+    "rate_limit": {
+      "hits_429": []
+    },
     "body": {
       "success": true,
       "code": "SUCCESS",
